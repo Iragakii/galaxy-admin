@@ -69,7 +69,7 @@ const Sidebar: FC<SidebarProps> = ({ activeTab, onTabChange }) => {
           <div className="flex items-center space-x-3">
             <div className="relative">
               <div className="w-12 h-12 rounded-full bg-linear-to-br from-purple-400 to-blue-400 flex items-center justify-center text-xl">
-                👑
+                <img src="/admin.svg" alt="" className="w-10 h-10" />
               </div>
               <div className="absolute -bottom-1 -right-1 w-4 h-4 bg-green-400 rounded-full border-2 border-black/80"></div>
             </div>

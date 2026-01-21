@@ -3,7 +3,7 @@ import type { FC } from 'react';
 const ActivityFeed: FC = () => {
   const activities = [
     { user: 'John Smith', action: 'made a payment', amount: '$12.50', time: '2 min ago', icon: '💳' },
-    { user: 'System', action: 'daily report generated', time: '1 hour ago', icon: '📊' },
+    { user: 'System', action: 'daily report generated', time: '1 hour ago', icon: '/analytics.svg' },
     { user: 'Emma Johnson', action: 'added balance', amount: '$50.00', time: '3 hours ago', icon: '💰' },
     { user: 'Admin', action: 'updated service prices', time: '5 hours ago', icon: '⚡' },
     { user: 'Michael Brown', action: 'ordered lunch', amount: '$5.99', time: '1 day ago', icon: '🍔' },
@@ -29,7 +29,11 @@ const ActivityFeed: FC = () => {
             style={{ animationDelay: `${index * 100}ms` }}
           >
             <div className="p-3 rounded-xl bg-linear-to-br from-purple-500/20 to-blue-500/20 border border-white/10 group-hover:scale-110 transition-transform duration-300">
-              <span className="text-lg">{activity.icon}</span>
+              {activity.icon.startsWith('/') ? (
+                <img src={activity.icon} alt="" className="w-6 h-6" />
+              ) : (
+                <span className="text-lg">{activity.icon}</span>
+              )}
             </div>
             
             <div className="flex-1">

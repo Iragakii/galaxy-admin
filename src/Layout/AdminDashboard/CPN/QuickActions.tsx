@@ -2,7 +2,7 @@ import type { FC } from 'react';
 
 const QuickActions: FC = () => {
   const actions = [
-    { icon: '📊', label: 'Generate Report', color: 'from-purple-500 to-blue-500' },
+    { icon: '/analytics.svg', label: 'Generate Report', color: 'from-purple-500 to-blue-500' },
     { icon: '💰', label: 'Add Balance', color: 'from-green-500 to-emerald-500' },
     { icon: '📧', label: 'Send Notification', color: 'from-blue-500 to-cyan-500' },
     { icon: '⚡', label: 'System Check', color: 'from-orange-500 to-yellow-500' },
@@ -27,7 +27,11 @@ const QuickActions: FC = () => {
             <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
             <div className="relative flex flex-col items-center space-y-2">
               <div className={`p-3 rounded-xl bg-linear-to-br ${action.color} border border-white/20`}>
-                <span className="text-xl">{action.icon}</span>
+                {action.icon.startsWith('/') ? (
+                  <img src={action.icon} alt="" className="w-5 h-5" />
+                ) : (
+                  <span className="text-xl">{action.icon}</span>
+                )}
               </div>
               <span className="text-sm font-medium text-white/90">{action.label}</span>
             </div>

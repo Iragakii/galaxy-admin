@@ -18,7 +18,7 @@ const StatsCard: FC<StatsCardProps> = ({
 }) => {
   return (
     <div 
-      className={`cursor-pointer group relative overflow-hidden rounded-2xl border ${borderColor} bg-linear-to-br ${color} backdrop-blur-sm py-6 px-4 transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl hover:shadow-purple-500/10 animate-fadeInUp`}
+      className={`cursor-pointer  group relative overflow-hidden rounded-2xl border ${borderColor} bg-linear-to-br ${color} backdrop-blur-sm py-6 px-4 transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl hover:shadow-purple-500/10 animate-fadeInUp`}
       style={{ animationDelay: `${delay}ms` }}
     >
       <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
@@ -40,8 +40,11 @@ const StatsCard: FC<StatsCardProps> = ({
         </div>
         
         <div className={`absolute -right-3 bottom-18 p-2 rounded-xl bg-linear-to-br ${color.replace('/20', '/30')} border ${borderColor} group-hover:scale-110 transition-transform duration-300`}>
-          <span className="text-2xl">{icon}</span>
-        
+          {icon.startsWith('/') ? (
+            <img src={icon} alt="" className="w-8 h-8" />
+          ) : (
+            <span className="text-2xl">{icon}</span>
+          )}
         </div>
       </div>
 

@@ -3,14 +3,14 @@ import StatsCard from './StatsCard';
 
 const StatsGrid: FC = () => {
   const stats = [
-    { 
-      title: 'Total Revenue', 
-      value: '$45,231.89', 
-      change: '+20.1%', 
-      icon: '💰', 
-      color: 'from-green-500/20 to-emerald-500/20', 
-      borderColor: 'border-green-500/30', 
-      trend: 'up' as const 
+    {
+      title: 'Total Revenue',
+      value: '$45,231.89',
+      change: '+20.1%',
+      icon: '/money.svg',
+      color: 'from-green-500/20 to-emerald-500/20',
+      borderColor: 'border-green-500/30',
+      trend: 'up' as const
     },
     { 
       title: 'Total Orders', 
@@ -30,14 +30,14 @@ const StatsGrid: FC = () => {
       borderColor: 'border-purple-500/30', 
       trend: 'up' as const 
     },
-    { 
-      title: 'Services', 
-      value: '24', 
-      change: '+3', 
-      icon: '⚡', 
-      color: 'from-orange-500/20 to-yellow-500/20', 
-      borderColor: 'border-orange-500/30', 
-      trend: 'up' as const 
+    {
+      title: 'Services',
+      value: '24',
+      change: '+3',
+      icon: '/service.svg',
+      color: 'from-orange-500/20 to-yellow-500/20',
+      borderColor: 'border-orange-500/30',
+      trend: 'up' as const
     }
   ];
 

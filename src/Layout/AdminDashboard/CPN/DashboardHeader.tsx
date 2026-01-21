@@ -26,7 +26,7 @@ const DashboardHeader: FC = () => {
           
           <div className="flex items-center space-x-2">
             <div className="p-2 rounded-lg bg-linear-to-r from-green-500/20 to-emerald-500/20 border border-white/10">
-              <span className="text-lg">⚡</span>
+              <img src="/service.svg" alt="" className='w-7 h-7'/>
             </div>
             <div>
               <p className="text-white/60 text-sm">Services</p>
@@ -46,7 +46,7 @@ const DashboardHeader: FC = () => {
           
           <div className="flex items-center space-x-2">
             <div className="p-2 rounded-lg bg-linear-to-r from-cyan-500/20 to-blue-500/20 border border-white/10">
-              <span className="text-lg">📈</span>
+              <img src="/analytics.svg" alt="" className="w-7 h-7" />
             </div>
             <div>
               <p className="text-white/60 text-sm">Analytics</p>

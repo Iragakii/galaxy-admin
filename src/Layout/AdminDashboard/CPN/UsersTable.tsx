@@ -28,10 +28,10 @@ const UsersTable: FC = () => {
           <p className="text-white/60 text-sm mt-1">Manage student accounts</p>
         </div>
         <div className="flex space-x-3">
-          <button className="px-4 py-2 rounded-xl bg-linear-to-r from-purple-500 to-blue-500 text-white font-medium hover:opacity-90 transition-opacity">
+          <button className="cursor-pointer px-4 py-2 rounded-xl bg-linear-to-r from-purple-500 to-blue-500 text-white font-medium hover:opacity-90 transition-opacity">
             + Add User
           </button>
-          <button className="text-white px-4 py-2 rounded-xl bg-black/40 border border-white/10 hover:border-purple-500/50 transition-all">
+          <button className="text-white cursor-pointer px-4 py-2 rounded-xl bg-black/40 border border-white/10 hover:border-purple-500/50 transition-all">
             Export
           </button>
         </div>
